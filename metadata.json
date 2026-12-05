@@ -1,0 +1,6 @@
+{
+  "name": "VoxDub Studio",
+  "description": "Real-time AI video and movie audio translator with consistent male and female person-to-person voices and natural cloud dubbing.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
